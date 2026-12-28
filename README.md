@@ -1,5 +1,7 @@
 # iLoveVideoEditor MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ilovevideoeditor-mcp-server-59702415/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ilovevideoeditor-mcp-server-59702415)
+
 Model Context Protocol (MCP) server that lets AI agents (Claude, ChatGPT, Cursor,
 and any MCP client) render videos with [iLoveVideoEditor](https://ilovevideoeditor.com):
 list motion-design templates, fill in variables, submit JSON-to-MP4 render jobs,
